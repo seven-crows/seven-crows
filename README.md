@@ -1,6 +1,6 @@
 <div align="center">
 
- [ᴀᴛᴀʙᴏᴏᴋ](https://crimson-fangs.atabook.org/)
+ [ᴀᴛᴀʙᴏᴏᴋ](https://hollow-feather.atabook.org/)
 
 </div>
 
